@@ -1,7 +1,5 @@
 # Sprite Animation Demo
 
-Demo em `Python + Pygame` usando a spritesheet de Super Sonic que foi adicionada ao projeto.
-
 ## Requisitos
 
 - Python 3.11 ou superior
